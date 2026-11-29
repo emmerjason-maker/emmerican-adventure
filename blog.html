@@ -1437,7 +1437,7 @@ It is officially crunch time for our international move! As many of you know, br
     }
   </script>
   <!-- Google Translate — opens translate.google.com with current page URL -->
-  <div id="translate-picker" style="display:none;position:fixed;z-index:9999;background:var(--paper);border:1px solid var(--paper-dark);border-radius:4px;padding:10px;box-shadow:0 4px 16px rgba(0,0,0,0.18);min-width:160px;">
+  <div id="translate-picker" style="display:none;position:fixed;z-index:9999;background:var(--paper);border:1px solid var(--paper-dark);border-radius:4px;padding:10px;box-shadow:0 4px 16px rgba(0,0,0,0.18);min-width:160px;max-height:70vh;overflow-y:auto;">
     <div style="font-size:0.7rem;opacity:0.6;margin-bottom:6px;letter-spacing:0.06em;">TRANSLATE TO</div>
     <div id="translate-langs"></div>
   </div>
@@ -1447,6 +1447,7 @@ It is officially crunch time for our international move! As many of you know, br
       ['🇯🇵 Japanese','ja'],['🇰🇷 Korean','ko'],['🇨🇳 Chinese','zh-CN'],
       ['🇫🇷 French','fr'],['🇩🇪 German','de'],['🇪🇸 Spanish','es'],
       ['🇵🇹 Portuguese','pt'],['🇩🇰 Danish','da'],
+      ['🇹🇼 Chinese (Traditional)','zh-TW'],['🇸🇪 Swedish','sv'],['🇹🇭 Thai','th'],['🇻🇳 Vietnamese','vi'],
     ];
     (function(){
       var container = document.getElementById('translate-langs');
